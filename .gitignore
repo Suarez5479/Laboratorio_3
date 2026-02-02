@@ -1,0 +1,19 @@
+# ======================
+# DATA - NO VERSIONAR
+# ======================
+data/
+*.parquet
+*.crc
+_delta_log/
+
+# ======================
+# JUPYTER
+# ======================
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ======================
+# TEMP / OS
+# ======================
+.Trash-*
+.DS_Store
